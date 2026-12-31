@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f7f9"><title>H FDE · 专业知识助手</title><link rel="stylesheet" href="styles.css"><script src="config.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+  <div class="workspace"><div class="monogram">H</div><div><strong>FDE Workspace</strong><small>个人知识工作台</small></div></div>
+  <button class="new" id="newChat"><span aria-hidden="true">＋</span> 新建对话</button>
+  <div class="section-title">工作空间</div>
+  <button class="nav active" id="agentNav"><span class="nav-icon">◈</span> FDE Expert <span class="dot"></span></button>
+  <button class="nav" id="knowledgeNav"><span class="nav-icon">▤</span> 知识来源</button>
+  <div class="section-title history-title">历史对话 <button class="icon small" id="clearHistory" title="清空本地历史" aria-label="清空本地历史">⋯</button></div>
+  <nav id="history" class="history"></nav>
+  <div class="sidebar-footer"><strong>H<span> FDE</span></strong><button class="icon" id="helpBtn" aria-label="帮助" title="帮助">?</button></div>
+</aside>
+<main class="main">
+<header class="top"><button class="icon mobile" id="menuBtn" aria-label="打开菜单">☰</button><div class="agent-mark">✦</div><div class="heading"><strong>FDE Expert Agent</strong><small>Forward Deployed Engineering</small></div><div class="top-actions"><span id="connection" class="connection"></span><button class="quiet" id="sourcesBtn">▤ <span>参考资料</span></button><a class="quiet direct" href="https://udify.app/agent/UZCk8mJk3bbtfsnq" target="_blank" rel="noopener">原版对话 ↗</a></div></header>
+<section class="scroll" id="scroll"><div class="chat" id="chat"></div></section>
+<div class="composer-area"><div id="notice" class="notice" role="status"></div><form id="composer" class="composer"><label class="sr-only" for="question">输入问题</label><textarea id="question" placeholder="向 FDE Expert 提问…" rows="2" maxlength="12000" required></textarea><div class="composer-bottom"><span>FDE 知识助手</span><button class="send" id="send" type="submit" aria-label="发送">↑</button></div></form><div class="disclaimer">AI 可能出错，请核实关键结论与参考资料。</div></div>
+</main>
+<aside class="sources" id="sources"><div class="sources-head"><div><strong>参考资料</strong><small>当前对话的知识依据</small></div><button class="icon" id="closeSources" aria-label="关闭参考资料">×</button></div><div id="sourceList" class="source-list"></div></aside>
+</div>
+<dialog id="help"><div class="dialog-head"><strong>关于 H FDE</strong><button class="icon" id="closeHelp" aria-label="关闭说明">×</button></div><p>H FDE 是基于现有 Dify Agent 的独立界面。会话历史保存在当前浏览器。</p><p id="helpStatus"></p><a class="primary-link" href="https://udify.app/agent/UZCk8mJk3bbtfsnq" target="_blank" rel="noopener">打开已发布的 Dify Agent ↗</a></dialog>
+</body></html>
